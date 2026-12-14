@@ -5,7 +5,7 @@ codes and Ed25519 signatures. Anyone can re-check it offline.
 
 **Bloom** · [Gate](https://github.com/astyboyy-ship-it/bloom-gate) · [Boundary](https://github.com/astyboyy-ship-it/bloom-boundary) · [Harness](https://github.com/astyboyy-ship-it/bloom-harness) · [Exchange](https://github.com/astyboyy-ship-it/bloom-exchange) · [Scout Match](https://github.com/astyboyy-ship-it/bloom-scout-match) · [Run it](https://github.com/astyboyy-ship-it/bloom-scout/blob/main/TESTING.md#the-black-box-chain-without-npm-install) · [Where it broke?](https://github.com/astyboyy-ship-it/bloom-scout/issues/new?title=Where%20it%20broke%3A%20&body=Command%3A%0A%0ALast%20lines%20of%20output%3A%0A%0AOS%20and%20Node%20version%3A%0A)
 
-## Run it first: under a minute, no npm install
+## Run it first: no npm install
 
 Node 22.18 or newer, and git:
 
@@ -39,10 +39,12 @@ macOS and Windows with Node 20, 22 and 24; the Harness's on the same three syste
 ## Track 2: Bloom Scout Match (applied: SaaS and vendor renewal defense)
 
 [bloom-scout-match](https://github.com/astyboyy-ship-it/bloom-scout-match): it reads the renewal files you choose
-(contracts, invoices, seat reports), finds the savings and the price traps, and drafts the vendor emails. Nothing is
-sent or approved without a named person's approval, and each approval comes with a signed receipt. It runs on your
-machine, offline. The engine is not public yet: we run pilots on redacted files.
-[Request a pilot →](https://github.com/astyboyy-ship-it/bloom-scout-match/issues/new?title=Pilot%20request)
+(contracts, invoices, seat reports), finds the savings and the price traps, and drafts the vendor emails. A saving
+counts only after an approver's name is entered; the receipt is signed by the relay and commits to that name by
+hash, and the approver does not sign it. The engine makes no network calls and calls no model. It is not public
+yet, so a pilot runs on our machine, from a plain terminal with no AI assistant reading your files. No pilot has
+been run yet; the first will be on redacted files.
+[Request a pilot (opens a public GitHub issue) →](https://github.com/astyboyy-ship-it/bloom-scout-match/issues/new?title=Pilot%20request)
 
 ## What is proven, and what is not built yet
 
